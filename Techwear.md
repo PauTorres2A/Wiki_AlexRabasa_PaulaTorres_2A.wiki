@@ -4,3 +4,4 @@ El 'teachwear' es una moda que se caracteriza por combinar la comodidad, la tecn
 
 ![techwearmodels][img1]
 
+![](https://www.google.com/search?q=techwear+que+es&rlz=1C1ONGR_esES963ES963&source=lnms&tbm=isch&sa=X&ved=2ahUKEwj8vtHSku_zAhUNmBQKHT7RBhgQ_AUoAXoECAEQAw&biw=1920&bih=969&dpr=1#imgrc=VS8pcddRA92p0M&imgdii=YFlU5iT1S4NayM)

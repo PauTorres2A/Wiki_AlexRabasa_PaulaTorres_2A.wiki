@@ -1,0 +1,6 @@
+#TECHWEAR
+
+El 'teachwear' es una moda que se caracteriza por combinar la comodidad, la tecnología en textiles y el diseño futurista para crear prendas funcionales para la vida diaria pero con un toque dramático y apocalíptico
+
+![techwearmodels][img1]
+

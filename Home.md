@@ -1,2 +1,6 @@
-Welcome to the Wiki_AlexRabasa_PaulaTorres_2A wiki!
+Welcome to the wiki!
+
+===
+
+# ÍNDICE
 

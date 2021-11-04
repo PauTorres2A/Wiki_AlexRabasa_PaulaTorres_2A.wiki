@@ -14,7 +14,7 @@ Elementos que puedes utilizar para llevar un estilo techwear:
 * Chalecos y mochilas 
 * Guantes
 
-![img2](https://www.google.com/search?q=techwear+&tbm=isch&ved=2ahUKEwitm5T-pv7zAhUMBRoKHTFADS8Q2-cCegQIABAA&oq=techwear+&gs_lcp=CgNpbWcQAzIECAAQQzIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDoECAAQHjoGCAAQCBAeOgQIABAYULoGWLoGYL8HaABwAHgAgAFkiAG7AZIBAzEuMZgBAKABAaoBC2d3cy13aXotaW1nwAEB&sclient=img&ei=x5uDYe2bL4yKaLGAtfgC&bih=969&biw=1920&rlz=1C1ONGR_esES963ES963#imgrc=V1_oTT4pw81D9M&imgdii=FIAwI5Mho7gVOM)
+![img2](https://github.com/PauTorres2A/Wiki_AlexRabasa_PaulaTorres_2A/blob/main/techwearmodels2.jpg)
 
 Aquí os dejamos unos cuantos enlaces de las tiendas mas conocidas de este estilo:
 

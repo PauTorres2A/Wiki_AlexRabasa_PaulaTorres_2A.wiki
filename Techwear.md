@@ -17,5 +17,7 @@ Elementos que puedes utilizar para llevar un estilo techwear:
 Aquí os dejamos unos cuantos enlaces de las tiendas mas conocidas de este estilo:
 
 [TechwearClub](https://www.techwearclub.com/collections/bestseller-men)
+
 [Nevstudio](https://nevstudio.com/pages/techwear-outfits)
+
 [Shadow](https://techwear-outfits.com/products/techwear-kimono)

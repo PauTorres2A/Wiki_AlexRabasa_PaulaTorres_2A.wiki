@@ -5,5 +5,5 @@ El 'teachwear' es una moda que se caracteriza por combinar la comodidad, la tecn
 ![img1](https://github.com/PauTorres2A/Wiki_AlexRabasa_PaulaTorres_2A/blob/main/techwearmodels.jpg)
 
 
-*Ropa negra
-*Zapatos
+* Ropa negra
+* Zapatos

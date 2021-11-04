@@ -23,3 +23,8 @@ Aquí os dejamos unos cuantos enlaces de las tiendas mas conocidas de este estil
 - [Nevstudio](https://nevstudio.com/pages/techwear-outfits)
 
 - [Shadow](https://techwear-outfits.com/products/techwear-kimono)
+
+| Ropa | Complementos | 
+| Chaqueta | Gorros | 
+| Sudaderas | Gorras | 
+| Gabardinas | Chalecos | 

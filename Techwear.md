@@ -4,6 +4,12 @@ El 'teachwear' es una moda que se caracteriza por combinar la comodidad, la tecn
 
 ![img1](https://github.com/PauTorres2A/Wiki_AlexRabasa_PaulaTorres_2A/blob/main/techwearmodels.jpg)
 
+Elementos que puedes utilizar para llevar un estilo techwear:
 
 * Ropa negra
-* Zapatos
+* Botas o bambas militares
+* Pantalones cargo
+* Máscaras o mascarillas
+* Gorras o gorros
+* Chalecos y mochilas 
+* Guantes

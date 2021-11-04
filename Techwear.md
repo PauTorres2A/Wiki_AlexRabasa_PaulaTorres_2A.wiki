@@ -24,6 +24,7 @@ Aquí os dejamos unos cuantos enlaces de las tiendas mas conocidas de este estil
 
 - [Shadow](https://techwear-outfits.com/products/techwear-kimono)
 
+
 | Ropa | Complementos | 
 | Chaqueta | Gorros | 
 | Sudaderas | Gorras | 

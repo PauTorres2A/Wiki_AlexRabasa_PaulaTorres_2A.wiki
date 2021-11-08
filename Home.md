@@ -1,6 +1,8 @@
+# Urban Style
+
 ### Welcome to the wiki!
 
-# ÍNDICE
+## ÍNDICE
 
 - Techwear
 

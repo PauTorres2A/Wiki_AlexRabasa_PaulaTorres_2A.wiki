@@ -15,3 +15,11 @@ Elementos que puedes utilizar para llevar un estilo techwear:
 * Guantes
 
 ![img2](https://github.com/PauTorres2A/Wiki_AlexRabasa_PaulaTorres_2A/blob/main/Street_Goth2.jpg)
+
+Aquí os dejamos unos cuantos enlaces de las tiendas mas conocidas de este estilo:
+
+- [Etsy](https://www.etsy.com/es/market/street_goth)
+
+- [Nevstudio](https://nevstudio.com/pages/techwear-outfits)
+
+- [Shadow](https://techwear-outfits.com/products/techwear-kimono)

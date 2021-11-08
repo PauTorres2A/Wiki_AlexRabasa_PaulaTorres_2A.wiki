@@ -13,3 +13,5 @@ Elementos que puedes utilizar para llevar un estilo techwear:
 * Gorras o capuchas
 * Sudaderas y/o chaquetas de cuero
 * Guantes
+
+![img2](https://github.com/PauTorres2A/Wiki_AlexRabasa_PaulaTorres_2A/blob/main/Street_Goth2.jpg)
